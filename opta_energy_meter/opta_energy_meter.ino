@@ -37,8 +37,8 @@ using namespace rtos;
 /**
  * Credenciais WiFi 
  */
-const char* WIFI_SSID = "Pos_Sist_Emb";
-const char* WIFI_PASS = "LPFS@senai109";
+const char* WIFI_SSID = "";
+const char* WIFI_PASS = "";
 
 /**
  * Configurações MQTT
